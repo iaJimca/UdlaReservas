@@ -3,7 +3,7 @@
 set -e
 # Escriban aqui sus usuarios de GitHub (sin @):
 ISMAEL="iaJimca"
-ERICK=""
+ERICK="ErickEspinosa-del"
 
 gh label create Debe --color b60205 --force
 gh label create 'Debería' --color d93f0b --force
