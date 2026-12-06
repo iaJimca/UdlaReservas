@@ -2,7 +2,7 @@
 # Requiere GitHub CLI (gh auth login). Ejecutar dentro del repositorio.
 set -e
 # Escriban aqui sus usuarios de GitHub (sin @):
-ISMAEL=""
+ISMAEL="iaJimca"
 ERICK=""
 
 gh label create Debe --color b60205 --force
