@@ -12,7 +12,7 @@ El ususario intenta reservar alguno de los diferentes espacios de la universidad
 
 - **Qué es:** App.
 - **Tarea principal que evaluamos:** reservar una sala de estudio de la biblioteca para el martes.
-- **Captura:** ![Interfaz original](figma/01-inicio.png)
+- **Captura:** ![Interfaz original](figma/original.png)
 
 ## Qué significa "funcionando" en este proyecto
 
