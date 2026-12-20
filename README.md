@@ -2,9 +2,7 @@
 
 Plantilla para construir, por sprints y con ayuda de la IA, la aplicación web de su proyecto: la misma interfaz que evaluaron en el Progreso 1 y midieron en el Progreso 2, ahora funcionando.
 
-> Ejemplo completo (caso del cubículo de la biblioteca): [hci-proyecto-ejemplo](https://github.com/AndSanG/hci-proyecto-ejemplo), [ver publicado](https://andsang.github.io/hci-proyecto-ejemplo/)
-
-<!-- Al usar la plantilla, cambien el título por el nombre de su app y completen esta línea: -->
+> UdlaReservas: https://github.com/iaJimca/UdlaReservas.git
 
 **Equipo:** NRC_5445, Equipo 1, Ismael Jiménez y Erick Espinosa.
 
