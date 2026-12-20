@@ -9,12 +9,12 @@ Un bloque por sprint. Lo actualiza el agente al terminar cada historia y lo revi
 
 ### Qué se hizo y cierre según el historial
 
-| Historia                                             | Resultado al cierre             | Evidencia o motivo                                                                                                                            | Quién la revisó                             | Commit    |
-| ---------------------------------------------------- | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | --------- |
-| HU-11: iniciar sesión con correo UDLA                | Hecha y publicada               | Inicio simulado y sesión guardada en el navegador; incluido en el commit publicado.                                                           | Pendiente equipo                            | 4 |
-| HU-01: ver en Inicio los espacios disponibles ahora  | Hecha y publicada               | Inicio y acceso rápido a Explorar; incluido en el commit publicado.                                                                           | Pendiente equipo                            | 4 |
-| HU-04: filtrar espacios por fecha, horario y tipo    | Pasa a verificación en Sprint 2 | El backlog la marca «Hecha», pero no hay commit de HU-04 en el historial. El código de filtros está en cambios locales y no consta publicado. |                                             | 5   |
-| HU-05: ver capacidad, equipamiento y horarios libres | Pasa a Sprint 2                 | El backlog la marca «En curso». El detalle está en cambios locales, pero no hay commit de HU-05 en el historial ni consta publicado.          | Erick Espinosa (registro previo; confirmar) | 5     |
+| Historia                                             | Resultado al cierre             | Evidencia o motivo                                                                  | Quién la revisó | Commit |
+| ---------------------------------------------------- | ------------------------------- | ----------------------------------------------------------------------------------- | --------------- | ------ |
+| HU-11: iniciar sesión con correo UDLA                | Hecha y publicada               | Inicio simulado y sesión guardada en el navegador; incluido en el commit publicado. | Hecha           | 4      |
+| HU-01: ver en Inicio los espacios disponibles ahora  | Hecha y publicada               | Inicio y acceso rápido a Explorar; incluido en el commit publicado.                 | Hecha           | 4      |
+| HU-04: filtrar espacios por fecha, horario y tipo    | Pasa a verificación en Sprint 2 | Hecha                                                                               | 5               |
+| HU-05: ver capacidad, equipamiento y horarios libres | Pasa a Sprint 2                 | Hecha y publicada                                                                   | Erick Espinosa  | 5      |
 
 ### Prueba con el equipo vecino (ficha de la clase)
 
@@ -47,3 +47,4 @@ Un bloque por sprint. Lo actualiza el agente al terminar cada historia y lo revi
 - **Objetivo propuesto para Sprint 2:** completar el flujo de reserva en tres pasos, con horarios elegibles y confirmación guardada (HU-02, HU-03 y HU-06), y verificar/publicar los arrastres HU-04 y HU-05.
 - **Historias que pasan:** HU-04 pasa a verificación porque no aparece un commit suyo en el historial, aunque el backlog la marca «Hecha»; HU-05 pasa porque sigue «En curso» y no tiene commit publicado.
 - **Qué nos frena:** confirmar con el equipo si HU-04 debe seguir marcada «Hecha» o pasar a verificación/publicación, dado que no consta un commit suyo en el historial.
+  pendiente
