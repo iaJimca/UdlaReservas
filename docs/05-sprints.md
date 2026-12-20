@@ -11,10 +11,10 @@ Un bloque por sprint. Lo actualiza el agente al terminar cada historia y lo revi
 
 | Historia                                             | Resultado al cierre             | Evidencia o motivo                                                                  | Quién la revisó | Commit |
 | ---------------------------------------------------- | ------------------------------- | ----------------------------------------------------------------------------------- | --------------- | ------ |
-| HU-11: iniciar sesión con correo UDLA                | Hecha y publicada               | Inicio simulado y sesión guardada en el navegador; incluido en el commit publicado. | Hecha           | 4      |
+| HU-11: iniciar sesión con correo UDLA                | Hecha y publicada               | Inicio simulado y sesión guardada en el navegador; incluido en el commit publicado. |Erick Espinosa           | 4      |
 | HU-01: ver en Inicio los espacios disponibles ahora  | Hecha y publicada               | Inicio y acceso rápido a Explorar; incluido en el commit publicado.                 | Erick Espinosa            | 4      |
-| HU-04: filtrar espacios por fecha, horario y tipo    | Pasa a verificación en Sprint 2 | Hecha                                                                               | Erick Espinosa  | 5 |
-| HU-05: ver capacidad, equipamiento y horarios libres | Pasa a Sprint 2                 | Hecha y publicada                                                                   | Erick Espinosa  | 5      |
+| HU-04: filtrar espacios por fecha, horario y tipo    | Pasa a verificación en Sprint 2 | Ventana emergente para filtrar la búsqueda en la pantalla de explorar                | Erick Espinosa  | 5 |
+| HU-05: ver capacidad, equipamiento y horarios libres | Pasa a Sprint 2                 | Al ingresar a ver sala se ve todas la información de la sala                         | Erick Espinosa  | 5      |
 
 ### Prueba con el equipo vecino (ficha de la clase)
 
