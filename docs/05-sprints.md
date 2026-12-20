@@ -11,8 +11,8 @@ Un bloque por sprint. Lo actualiza el agente al terminar cada historia y lo revi
 
 | Historia                                             | Qué se construyó                    | Quién la revisó | Commit |
 | ---------------------------------------------------- | ----------------------------------- | --------------- | ------ |
-| HU-11: iniciar sesión con correo UDLA                | la pantalla de inicio de sesion     | Erick Espinosa  | 4      |
-| HU-01: ver en Inicio los espacios disponibles ahora  | la pantalla de inicio               | Erick Espinosa  | 4      |
+| HU-11: iniciar sesión con correo UDLA                | pantalla de inicio de sesión, validación simulada y sesión persistente | Pendiente equipo | - |
+| HU-01: ver en Inicio los espacios disponibles ahora  | la pantalla de inicio con una reserva rápida hacia Explorar | Pendiente equipo | - |
 | HU-05: ver capacidad, equipamiento y horarios libres | la pantalla de detalles del espacio | Erick Espinosa  | 4      |
 | HU-04: filtrar espacios por fecha, horario y tipo    | la pantalla de explorar             | Erick Espinosa  | 4      |
 
@@ -27,6 +27,7 @@ Un bloque por sprint. Lo actualiza el agente al terminar cada historia y lo revi
 | Diferencia  | ¿La dejamos o la corregimos? | Dato o razón                   |
 | ----------- | ---------------------------- | ------------------------------ |
 | tipografias | lo dejamos                   | no influye ni afecta al diseño |
+| disponibilidad ahora | lo dejamos | Se decidió en la revisión inicial que prevalece "Disponible ahora" sobre "Disponible mañana" de la captura, para cumplir HU-01 |
 
 ### Fidelidad al cerrar el sprint
 

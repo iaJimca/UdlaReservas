@@ -40,7 +40,7 @@ La plantilla del curso.
   - `js/`: la lógica (sesión, filtros, reservas, calendario, recordatorios).
   - `manifest.json` e `img/`: nombre e ícono para instalar la app en el celular.
   - `docs/`: la documentación del proyecto; `docs/figma/` tiene las capturas de las pantallas.
-- **Cómo se guardan los datos:** en `localStorage` del navegador. Se guardan la sesión del usuario y sus reservas (activas, canceladas y el historial). Las claves usadas son: TODO: copiarlas de `js/` cuando exista el código.
+- **Cómo se guardan los datos:** en `localStorage` del navegador. Se guardan la sesión del usuario y sus reservas (activas, canceladas y el historial). Las claves usadas son: `udlareservas:sesion` para el usuario de ejemplo y, al construir las próximas historias, `udlareservas:reservas`. La contraseña no se guarda.
 - **Datos simulados:** la lista de espacios y sus horarios ocupados son datos de ejemplo escritos en el código, no vienen de Udla+.
 - **Para empezar de cero:** borrar los datos del sitio en el navegador (herramientas de desarrollador → Application → Local Storage → Clear).
 - **Cosas que no son obvias:** el inicio de sesión no valida contra ningún servidor; solo revisa el formato del correo y que la contraseña no esté vacía.

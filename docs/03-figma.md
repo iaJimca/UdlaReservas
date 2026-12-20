@@ -25,7 +25,7 @@ Por cada pantalla del flujo principal: una captura en `docs/figma/` y sus textos
   - "Iniciar sesión" con credenciales válidas lleva a la pantalla 1 (Inicio), con el usuario de ejemplo Lucía Martínez, y guarda la sesión en `localStorage` para no volver a pedirla.
   - "Iniciar sesión" con credenciales inválidas muestra el mensaje de error y se queda en esta pantalla.
   - Si ya hay una sesión guardada, la app abre directo en la pantalla 1.
-- **Cómo se valida (simulado, sin servidor):** _(Propuesto.)_ el correo debe tener formato válido y terminar en el dominio institucional @udla.edu.ec y la contraseña no debe estar vacía. Cualquier combinación que cumpla eso entra como Lucía Martínez. No se guarda la contraseña.
+- **Cómo se valida (simulado, sin servidor):** el correo debe tener formato válido y terminar en el dominio institucional @udla.edu.ec y la contraseña no debe estar vacía. Cualquier combinación que cumpla eso entra como Lucía Martínez. No se guarda la contraseña.
 
 ### Pantalla 1: Inicio
 
@@ -70,7 +70,7 @@ Por cada pantalla del flujo principal: una captura en `docs/figma/` y sus textos
 
 ### Pantalla 3: Detalle del espacio
 
-![Detalle del espacio](figma/03-detalle.png)
+![Detalle del espacio](figma/03-detalles.png)
 
 - **Para qué sirve:** ver las características del espacio, elegir fecha y hora y confirmar la reserva.
 - **Textos exactos:**
