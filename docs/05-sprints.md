@@ -11,10 +11,10 @@ Un bloque por sprint. Lo actualiza el agente al terminar cada historia y lo revi
 
 | Historia                                             | Qué se construyó                    | Quién la revisó | Commit |
 | ---------------------------------------------------- | ----------------------------------- | --------------- | ------ |
-| HU-11: iniciar sesión con correo UDLA                | la pantalla de inicio de sesion     | Erick Espinosa  | 2      |
-| HU-01: ver en Inicio los espacios disponibles ahora  | la pantalla de inicio               | Erick Espinosa  | 2      |
-| HU-05: ver capacidad, equipamiento y horarios libres | la pantalla de detalles del espacio | Erick Espinosa  | 2      |
-| HU-04: filtrar espacios por fecha, horario y tipo    | la pantalla de explorar             | Erick Espinosa  | 2      |
+| HU-11: iniciar sesión con correo UDLA                | la pantalla de inicio de sesion     | Erick Espinosa  | 4      |
+| HU-01: ver en Inicio los espacios disponibles ahora  | la pantalla de inicio               | Erick Espinosa  | 4      |
+| HU-05: ver capacidad, equipamiento y horarios libres | la pantalla de detalles del espacio | Erick Espinosa  | 4      |
+| HU-04: filtrar espacios por fecha, horario y tipo    | la pantalla de explorar             | Erick Espinosa  | 4      |
 
 ### Prueba con el equipo vecino (ficha de la clase)
 
