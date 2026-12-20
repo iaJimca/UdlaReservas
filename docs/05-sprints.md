@@ -20,7 +20,7 @@ Un bloque por sprint. Lo actualiza el agente al terminar cada historia y lo revi
 
 - **¿Terminó la tarea?** sí sin ayuda
 - **Dónde se trabó:** en ningun momento
-- **Sugerencia:**
+- **Sugerencia:** mejorara los iconos
 
 ### Diferencias con el Figma y decisión
 
