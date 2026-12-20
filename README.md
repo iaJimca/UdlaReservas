@@ -5,28 +5,29 @@ Plantilla para construir, por sprints y con ayuda de la IA, la aplicación web d
 > Ejemplo completo (caso del cubículo de la biblioteca): [hci-proyecto-ejemplo](https://github.com/AndSanG/hci-proyecto-ejemplo), [ver publicado](https://andsang.github.io/hci-proyecto-ejemplo/)
 
 <!-- Al usar la plantilla, cambien el título por el nombre de su app y completen esta línea: -->
-**Equipo:** TODO: NRC, número de equipo e integrantes.
 
-**URL:** TODO: su URL publicada
+**Equipo:** NRC_5445, Equipo 1, Ismael Jiménez y Erick Espinosa.
+
+**URL:** https://iajimca.github.io/UdlaReservas/
 
 ## Qué va dónde
 
-| Qué | Dónde | De dónde lo sacan |
-|---|---|---|
-| Problema, interfaz original y qué es "funcionando" | [docs/00-proyecto.md](docs/00-proyecto.md) | Progreso 1 |
-| Persona, escenario, hallazgos heurísticos | [docs/01-persona.md](docs/01-persona.md) | Progreso 1 |
-| Encuesta, entrevistas y métricas (línea base) | [docs/02-investigacion.md](docs/02-investigacion.md) | Progreso 2 |
-| Pantallas, textos y capturas del Figma | [docs/03-figma.md](docs/03-figma.md) y [docs/figma/](docs/figma/) | Progreso 2 (Taller de Figma y Funcionamiento) |
-| Colores, tipografía y espaciado | [docs/DESIGN.md](docs/DESIGN.md) y [css/tokens.css](css/tokens.css) | Su Figma |
-| Historias de usuario y plan de sprints | [docs/04-backlog.md](docs/04-backlog.md) | Taller ágil (semana 11) |
-| Lo que pasa en el sprint | [docs/05-sprints.md](docs/05-sprints.md) | Semana 12 (sprint 1) |
-| Declaración de uso de IA | [docs/06-ia.md](docs/06-ia.md) | Cada sesión con la IA |
-| Tecnología: qué usaron, cómo se ejecuta y cómo se publica | [docs/07-tecnologia.md](docs/07-tecnologia.md) | Su elección (obligatorio) |
-| Instrucciones para el agente | [AGENTS.md](AGENTS.md) | Ya está escrito: no lo cambien salvo que el docente lo pida |
-| Prompts listos | [prompts/](prompts/) | Para copiar y pegar |
-| Skills de diseño y evaluación heurística | [.agents/skills/](.agents/skills/) | Ya están: el agente las usa al diseñar una pantalla y al revisar |
-| La aplicación | `index.html`, `css/`, `js/` | La construye el agente, la revisan ustedes |
-| Nombre e ícono para instalarla en el celular | `manifest.json` e `img/` | Su Figma (el ícono de la app) |
+| Qué                                                       | Dónde                                                               | De dónde lo sacan                                                |
+| --------------------------------------------------------- | ------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| Problema, interfaz original y qué es "funcionando"        | [docs/00-proyecto.md](docs/00-proyecto.md)                          | Progreso 1                                                       |
+| Persona, escenario, hallazgos heurísticos                 | [docs/01-persona.md](docs/01-persona.md)                            | Progreso 1                                                       |
+| Encuesta, entrevistas y métricas (línea base)             | [docs/02-investigacion.md](docs/02-investigacion.md)                | Progreso 2                                                       |
+| Pantallas, textos y capturas del Figma                    | [docs/03-figma.md](docs/03-figma.md) y [docs/figma/](docs/figma/)   | Progreso 2 (Taller de Figma y Funcionamiento)                    |
+| Colores, tipografía y espaciado                           | [docs/DESIGN.md](docs/DESIGN.md) y [css/tokens.css](css/tokens.css) | Su Figma                                                         |
+| Historias de usuario y plan de sprints                    | [docs/04-backlog.md](docs/04-backlog.md)                            | Taller ágil (semana 11)                                          |
+| Lo que pasa en el sprint                                  | [docs/05-sprints.md](docs/05-sprints.md)                            | Semana 12 (sprint 1)                                             |
+| Declaración de uso de IA                                  | [docs/06-ia.md](docs/06-ia.md)                                      | Cada sesión con la IA                                            |
+| Tecnología: qué usaron, cómo se ejecuta y cómo se publica | [docs/07-tecnologia.md](docs/07-tecnologia.md)                      | Su elección (obligatorio)                                        |
+| Instrucciones para el agente                              | [AGENTS.md](AGENTS.md)                                              | Ya está escrito: no lo cambien salvo que el docente lo pida      |
+| Prompts listos                                            | [prompts/](prompts/)                                                | Para copiar y pegar                                              |
+| Skills de diseño y evaluación heurística                  | [.agents/skills/](.agents/skills/)                                  | Ya están: el agente las usa al diseñar una pantalla y al revisar |
+| La aplicación                                             | `index.html`, `css/`, `js/`                                         | La construye el agente, la revisan ustedes                       |
+| Nombre e ícono para instalarla en el celular              | `manifest.json` e `img/`                                            | Su Figma (el ícono de la app)                                    |
 
 ## Paso 1. Su copia del repositorio
 
@@ -38,13 +39,13 @@ Plantilla para construir, por sprints y con ayuda de la IA, la aplicación web d
 
 El proyecto es HTML, CSS y JavaScript sin instalar nada: funciona igual en las tres opciones.
 
-| Opción | Cómo se abre | A favor | Restricciones |
-|---|---|---|---|
-| **Codespaces** (laboratorio) | En su repositorio: **Code → Codespaces → Create codespace on main** | Todo en el navegador, sin instalar nada; trae Copilot | Cuota gratuita de unas 120 horas-núcleo al mes (unas 60 h con la máquina de 2 núcleos): **deténganlo al terminar** (Codespaces → ⋯ → Stop). Necesita buena conexión |
-| **VS Code en su computador** (casa) | Clonen con [GitHub Desktop](https://desktop.github.com) (File → Clone repository) y ábranlo en VS Code | Sin conexión, con cualquier agente (Copilot, Claude Code, Cursor) | Hay que instalar VS Code y git, e iniciar sesión en GitHub. En el laboratorio, cierren sesión al salir |
-| **Sin editor** | En su repositorio, tecla `.` (abre github.dev) y un chat de IA aparte | Sirve en cualquier computador | La IA no ve sus archivos: péguenle los docs y el prompt de [prompts/](prompts/) |
+| Opción                              | Cómo se abre                                                                                           | A favor                                                           | Restricciones                                                                                                                                                       |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Codespaces** (laboratorio)        | En su repositorio: **Code → Codespaces → Create codespace on main**                                    | Todo en el navegador, sin instalar nada; trae Copilot             | Cuota gratuita de unas 120 horas-núcleo al mes (unas 60 h con la máquina de 2 núcleos): **deténganlo al terminar** (Codespaces → ⋯ → Stop). Necesita buena conexión |
+| **VS Code en su computador** (casa) | Clonen con [GitHub Desktop](https://desktop.github.com) (File → Clone repository) y ábranlo en VS Code | Sin conexión, con cualquier agente (Copilot, Claude Code, Cursor) | Hay que instalar VS Code y git, e iniciar sesión en GitHub. En el laboratorio, cierren sesión al salir                                                              |
+| **Sin editor**                      | En su repositorio, tecla `.` (abre github.dev) y un chat de IA aparte                                  | Sirve en cualquier computador                                     | La IA no ve sus archivos: péguenle los docs y el prompt de [prompts/](prompts/)                                                                                     |
 
-Para ver la app mientras trabajan: abran `index.html` en el navegador (doble clic) o, en VS Code y Codespaces, con la extensión **Live Server** (clic derecho en `index.html` → *Open with Live Server*).
+Para ver la app mientras trabajan: abran `index.html` en el navegador (doble clic) o, en VS Code y Codespaces, con la extensión **Live Server** (clic derecho en `index.html` → _Open with Live Server_).
 
 **Copilot gratis:** con la cuenta de estudiante de [GitHub Education](https://education.github.com/pack) tienen Copilot Pro sin costo y más cuota de Codespaces.
 
@@ -71,7 +72,7 @@ El agente construye con lo que ustedes le dan. Si los docs están vacíos, va a 
 1. Completen cada archivo de `docs/` con lo que ya tienen del P1, del P2 y del Taller ágil. Cada `TODO:` es algo por completar: bórrenlo cuando lo llenen.
 2. Exporten de Figma las pantallas del flujo principal (seleccionar el marco → Export → PNG) y súbanlas a `docs/figma/`.
 3. Copien los colores y la tipografía de su Figma en `docs/DESIGN.md`.
-4. En `docs/DESIGN.md`, sección *Layout*, elijan la **vista** (ver abajo).
+4. En `docs/DESIGN.md`, sección _Layout_, elijan la **vista** (ver abajo).
 
 ### Si su Figma es solo una app de teléfono
 
@@ -90,7 +91,7 @@ Cada sprint dura una semana. Por cada historia del sprint:
 
 1. **Pídanla:** abran el chat del agente y peguen [prompts/02-historia.md](prompts/02-historia.md) con el id de la historia (la primera vez, antes, [prompts/01-arrancar.md](prompts/01-arrancar.md)).
 2. **Revísenla:** ábranla en el navegador y en el celular y pasen la lista de [prompts/03-revisar.md](prompts/03-revisar.md). Si algo no cumple, pídanle al agente que lo corrija diciendo qué y por qué.
-3. **Guarden:** un commit por historia, con el id en el mensaje (`H3: elegir la hora`). En Codespaces o VS Code: panel *Source Control* → mensaje → *Commit* → *Sync*.
+3. **Guarden:** un commit por historia, con el id en el mensaje (`H3: elegir la hora`). En Codespaces o VS Code: panel _Source Control_ → mensaje → _Commit_ → _Sync_.
 4. **Anoten:** el agente actualiza `docs/05-sprints.md` y `docs/06-ia.md`; ustedes revisan que lo escrito sea cierto.
 
 Al cerrar el sprint: [prompts/04-cerrar-sprint.md](prompts/04-cerrar-sprint.md).
@@ -102,7 +103,7 @@ Al inicio de cada clase les pregunto **¿cómo van?**: qué hicieron, qué sigue
 ### GitHub Pages (mínimo, lo que se pide)
 
 1. En su repositorio: **Settings → Pages**.
-2. *Source*: **Deploy from a branch**. *Branch*: **main** y **/(root)**. **Save**.
+2. _Source_: **Deploy from a branch**. _Branch_: **main** y **/(root)**. **Save**.
 3. Esperen 1 o 2 minutos y recarguen: aparece la URL `https://usuario.github.io/nombre-del-repo/`.
 4. Ábranla en el celular. Cada commit que suban a `main` se publica solo en 1 o 2 minutos.
 
@@ -112,8 +113,8 @@ Al inicio de cada clase les pregunto **¿cómo van?**: qué hicieron, qué sigue
 
 Con la URL publicada se puede agregar a la pantalla de inicio y abre sin la barra del navegador, como una app:
 
-- **Android (Chrome):** menú ⋮ → *Agregar a la pantalla principal* (o *Instalar app*).
-- **iPhone (Safari):** botón Compartir → *Agregar a inicio*.
+- **Android (Chrome):** menú ⋮ → _Agregar a la pantalla principal_ (o _Instalar app_).
+- **iPhone (Safari):** botón Compartir → _Agregar a inicio_.
 
 Antes, cambien en `manifest.json` el nombre (`name` y `short_name`, el de su app) y el color (`theme_color`, el `--color-primary` de `css/tokens.css`), y reemplacen `img/icono-192.png` e `img/icono-512.png` por el ícono de su app exportado de Figma en PNG cuadrado de 192 y 512 px. Se lo pueden pedir al agente.
 
@@ -121,8 +122,8 @@ Antes, cambien en `manifest.json` el nombre (`name` y `short_name`, el de su app
 
 1. Entren a [app.netlify.com](https://app.netlify.com) con su cuenta de GitHub.
 2. **Add new site → Import an existing project → GitHub** y elijan su repositorio.
-3. *Build command*: vacío. *Publish directory*: `.` (un punto). **Deploy**.
-4. La URL es `https://nombre.netlify.app` (se cambia en *Site configuration → Change site name*). Cada commit a `main` se publica solo.
+3. _Build command_: vacío. _Publish directory_: `.` (un punto). **Deploy**.
+4. La URL es `https://nombre.netlify.app` (se cambia en _Site configuration → Change site name_). Cada commit a `main` se publica solo.
 
 Sin cuenta de GitHub conectada también sirve arrastrar la carpeta del proyecto a [app.netlify.com/drop](https://app.netlify.com/drop), pero así no se actualiza con los commits.
 
@@ -130,7 +131,7 @@ Sin cuenta de GitHub conectada también sirve arrastrar la carpeta del proyecto 
 
 1. Entren a [vercel.com](https://vercel.com) con su cuenta de GitHub.
 2. **Add New → Project → Import** su repositorio.
-3. *Framework Preset*: **Other**. Sin *Build Command* ni *Output Directory*. **Deploy**.
+3. _Framework Preset_: **Other**. Sin _Build Command_ ni _Output Directory_. **Deploy**.
 4. La URL es `https://nombre.vercel.app`. Cada commit a `main` se publica solo.
 
 Ninguna de las tres necesita archivos de configuración. Si usan Netlify o Vercel, pongan esa URL arriba en este README.
