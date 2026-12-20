@@ -2,29 +2,30 @@
    Los componentes usan estas variables; no escriban colores ni tamaños sueltos en estilos.css. */
 :root {
   /* Colores */
-  --color-primary: #8f0000;
+  --color-primary: #c01818;
+  --color-primary-pressed: #8c0303;
   --color-on-primary: #ffffff;
   --color-surface: #ffffff;
-  --color-surface-alt: #f6f1f1;
-  --color-on-surface: #222222;
-  --color-on-surface-muted: #555555;
-  --color-line: #cccccc;
+  --color-surface-alt: #f7f8fc;
+  --color-on-surface: #202335;
+  --color-on-surface-muted: #636a7e;
+  --color-line: #e6e8f0;
   --color-success: #2e7d32;
   --color-error: #c62828;
   --color-focus: #1565c0;
 
   /* Tipografía */
-  --font-family: Arial, Helvetica, sans-serif;
+  --font-family: Inter, Arial, Helvetica, sans-serif;
   --font-size-title: 24px;
-  --font-size-body: 18px;
+  --font-size-body: 16px;
   --font-size-label: 16px;
   --font-weight-bold: 700;
   --line-height-title: 1.25;
   --line-height-body: 1.5;
 
   /* Radios */
-  --rounded-sm: 4px;
-  --rounded-md: 8px;
+  --rounded-sm: 8px;
+  --rounded-md: 16px;
 
   /* Espaciado */
   --space-xs: 4px;
@@ -32,7 +33,9 @@
   --space-md: 16px;
   --space-lg: 24px;
   --space-xl: 32px;
+  --space-page: 20px;
   --touch-target: 44px;
+  --control-height: 48px;
   --content-width: 640px;
 
   /* Marco de celular (solo con data-vista="celular", en pantallas anchas) */

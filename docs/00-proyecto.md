@@ -2,17 +2,17 @@
 
 ## Nombre de la aplicación
 
-TODO: el nombre que aparece en su Figma.
+UdlaReservas
 
 ## El problema
 
-TODO: en dos o tres frases, qué intenta hacer el usuario, dónde lo hace hoy y qué le cuesta. Es la "puerta de Norman" que eligieron en el Progreso 1.
+El ususario intenta reservar alguno de los diferentes espacios de la universidad, este proceso se realiza por udla+, el principal conflcito es lo complejo, tardado y poco amigable con el usuario que es el proceso mediante udla+
 
 ## La interfaz original
 
-- **Qué es:** TODO: sitio, app o máquina, con su enlace si existe.
-- **Tarea principal que evaluamos:** TODO: la tarea de las pruebas del P2 (por ejemplo, "reservar un cubículo para hoy").
-- **Captura:** TODO: subir a `docs/figma/original.png` y enlazarla aquí: `![Interfaz original](figma/original.png)`
+- **Qué es:** App.
+- **Tarea principal que evaluamos:** reservar una sala de estudio de la biblioteca para el martes.
+- **Captura:** ![Interfaz original](figma/original.png)
 
 ## Qué significa "funcionando" en este proyecto
 
@@ -26,4 +26,6 @@ Los cinco puntos del Progreso 3 (no se cambian):
 
 ## Fuera de alcance
 
-TODO: lo que deciden no construir (por ejemplo, inicio de sesión real o pagos), para que el agente no lo agregue.
+- Conexión real con Udla+ o con cualquier servidor: los datos son simulados y se guardan solo en el navegador.
+- Pagos, notificaciones push y panel de administración.
+- Disponibilidad en tiempo real

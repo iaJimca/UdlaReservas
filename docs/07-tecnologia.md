@@ -2,22 +2,45 @@
 
 Pueden construir con la plantilla (HTML, CSS y JavaScript sin build, publicada en GitHub Pages) o con otra tecnología con la que se sientan más cómodos. Elijan lo que elijan, este archivo lo explica para que otra persona, o un agente de IA, pueda seguir el proyecto.
 
-Si usan la plantilla tal como viene, basta con escribir "La plantilla del curso" en la primera respuesta y completar las demás.
+La plantilla del curso.
 
 ## Qué usamos y por qué
 
-TODO: tecnología (por ejemplo, la plantilla, React con Vite, Flutter web, Figma Make, Lovable), herramienta de IA y dónde se publica. Por qué la eligieron: una ventaja y una limitación que encontraron.
+- **Tecnología:** la plantilla del curso: HTML, CSS y JavaScript puros, sin framework y sin paso de compilación (build).
+- **Herramienta de IA:** GitHub Copilot (modo Agent) dentro de VS Code.
+- **Dónde se publica:** GitHub Pages, en https://iajimca.github.io/UdlaReservas/
+- **Por qué la elegimos:** la plantilla no necesita instalar nada más que VS Code y git, funciona igual en el laboratorio y en casa, y cada commit a `main` se publica solo.
+- **Ventaja que encontramos:** ver los cambios al instante con Live Server.
+- **Limitación que encontramos:** no hay servidor. Todos los datos (sesión y reservas) viven en el navegador de cada dispositivo, así que no se comparten entre usuarios ni entre dispositivos, y la disponibilidad de los espacios es simulada. Tampoco se pueden enviar notificaciones con la app cerrada, por eso el recordatorio (HU-12) se muestra dentro de la app.
 
 ## Cómo se ejecuta
 
-TODO: los pasos para abrirla en un computador (por ejemplo, "doble clic en index.html" o "npm install y npm run dev").
+1. Clonar el repositorio con GitHub Desktop (File → Clone repository) y abrir la carpeta en VS Code.
+2. Abrir la app de una de estas dos formas:
+   - Doble clic en `index.html`, que se abre en el navegador.
+   - Con la extensión Live Server: clic derecho en `index.html` → Open with Live Server.
+3. No hay nada que instalar con `npm`. En un computador la app se ve centrada dentro de un marco de celular de 390 × 844 (`data-vista="celular"` en `index.html`); en un celular ocupa toda la pantalla.
+4. Para entrar, usar un correo con el dominio institucional y cualquier contraseña no vacía. El inicio de sesión es simulado y entra como el usuario de ejemplo Lucía Martínez.
 
 ## Cómo se publica
 
-TODO: dónde está publicada (GitHub Pages, Netlify, Vercel, Firebase Hosting u otro) y los pasos para publicar un cambio.
+- **Dónde está publicada:** GitHub Pages, desde la rama `main` y la carpeta raíz (`/(root)`), en https://iajimca.github.io/UdlaReservas/
+- **Cómo se publica un cambio:**
+  1. Guardar los cambios en VS Code.
+  2. En Source Control escribir el mensaje del commit con el id de la historia (por ejemplo, `HU-03: horarios ocupados atenuados`).
+  3. Pulsar Commit y luego Sync.
+  4. Esperar 1 o 2 minutos y recargar la URL. Cada commit a `main` se publica solo.
+- **Si sale 404:** esperar otro minuto y revisar que `index.html` esté en la raíz del repositorio, con ese nombre y en minúsculas.
 
 ## Qué tendría que saber otra persona para seguir
 
-TODO: dónde está cada parte (pantallas, datos, estilos), cómo se guardan los datos y cualquier cosa que no sea obvia. Si usaron un generador sin código, el enlace al proyecto y qué se exportó a este repositorio.
-
-Nunca pongan claves, tokens ni contraseñas en este archivo ni en el repositorio.
+- **Dónde está cada parte:**
+  - `index.html`: la estructura de la app y sus pantallas.
+  - `css/`: estilos; `css/tokens.css` guarda los colores, la tipografía y el espaciado que salen de Figma (`docs/DESIGN.md`).
+  - `js/`: la lógica (sesión, filtros, reservas, calendario, recordatorios).
+  - `manifest.json` e `img/`: nombre e ícono para instalar la app en el celular.
+  - `docs/`: la documentación del proyecto; `docs/figma/` tiene las capturas de las pantallas.
+- **Cómo se guardan los datos:** en `localStorage` del navegador. Se guardan la sesión del usuario y sus reservas (activas, canceladas y el historial). Las claves usadas son: TODO: copiarlas de `js/` cuando exista el código.
+- **Datos simulados:** la lista de espacios y sus horarios ocupados son datos de ejemplo escritos en el código, no vienen de Udla+.
+- **Para empezar de cero:** borrar los datos del sitio en el navegador (herramientas de desarrollador → Application → Local Storage → Clear).
+- **Cosas que no son obvias:** el inicio de sesión no valida contra ningún servidor; solo revisa el formato del correo y que la contraseña no esté vacía.
