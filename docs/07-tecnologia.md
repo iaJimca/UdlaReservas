@@ -11,7 +11,7 @@ La plantilla del curso.
 - **Dónde se publica:** GitHub Pages, en https://iajimca.github.io/UdlaReservas/
 - **Por qué la elegimos:** la plantilla no necesita instalar nada más que VS Code y git, funciona igual en el laboratorio y en casa, y cada commit a `main` se publica solo.
 - **Ventaja que encontramos:** ver los cambios al instante con Live Server.
-- **Limitación que encontramos:** no hay servidor. Todos los datos (sesión y reservas) viven en el navegador de cada dispositivo, así que no se comparten entre usuarios ni entre dispositivos, y la disponibilidad de los espacios es simulada. Tampoco se pueden enviar notificaciones con la app cerrada, por eso el recordatorio (HU-12) se muestra dentro de la app.
+- **Limitación actual:** no hay servidor y la disponibilidad es simulada. Por ahora, el código guarda la sesión en el navegador; el registro de reservas, el calendario y los recordatorios todavía no están implementados. Con esta arquitectura no se envían notificaciones cuando la app está cerrada.
 
 ## Cómo se ejecuta
 
@@ -37,10 +37,12 @@ La plantilla del curso.
 - **Dónde está cada parte:**
   - `index.html`: la estructura de la app y sus pantallas.
   - `css/`: estilos; `css/tokens.css` guarda los colores, la tipografía y el espaciado que salen de Figma (`docs/DESIGN.md`).
-  - `js/`: la lógica (sesión, filtros, reservas, calendario, recordatorios).
+  - `js/app.js`: navegación, inicio de sesión simulado y filtros actuales.
+  - `js/datos.js`: funciones genéricas para leer, guardar y borrar datos en `localStorage`.
+  - El guardado de reservas, el calendario y los recordatorios quedan pendientes.
   - `manifest.json` e `img/`: nombre e ícono para instalar la app en el celular.
   - `docs/`: la documentación del proyecto; `docs/figma/` tiene las capturas de las pantallas.
-- **Cómo se guardan los datos:** en `localStorage` del navegador. Se guardan la sesión del usuario y sus reservas (activas, canceladas y el historial). Las claves usadas son: `udlareservas:sesion` para el usuario de ejemplo y, al construir las próximas historias, `udlareservas:reservas`. La contraseña no se guarda.
+- **Cómo se guardan los datos:** la sesión del usuario de ejemplo se guarda en `localStorage` con la clave `udlareservas:sesion`. Aunque `js/datos.js` permite guardar otras claves, el código actual todavía no guarda reservas ni usa `udlareservas:reservas`. La contraseña no se guarda.
 - **Datos simulados:** la lista de espacios y sus horarios ocupados son datos de ejemplo escritos en el código, no vienen de Udla+.
 - **Para empezar de cero:** borrar los datos del sitio en el navegador (herramientas de desarrollador → Application → Local Storage → Clear).
 - **Cosas que no son obvias:** el inicio de sesión no valida contra ningún servidor; solo revisa el formato del correo y que la contraseña no esté vacía.

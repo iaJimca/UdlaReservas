@@ -18,7 +18,7 @@ function pantallaDeLaUrl() {
     return 'inicio';
   }
   const existe = pantallas().some(function (s) { return s.dataset.pantalla === nombre; });
-  return existe ? nombre : pantallas()[0].dataset.pantalla;
+  return existe ? nombre : 'inicio';
 }
 
 // Muestra una pantalla y oculta las demás. Lleva el foco al título para lectores de pantalla.
@@ -75,6 +75,107 @@ document.addEventListener('DOMContentLoaded', function () {
       irA('inicio');
     });
   }
+
+  // Mantiene el detalle sincronizado con el espacio que se abrió desde Explorar.
+  document.querySelectorAll('.ver-sala').forEach(function (enlace) {
+    enlace.addEventListener('click', function (evento) {
+      evento.preventDefault();
+      const nombre = enlace.dataset.espacio;
+      document.querySelectorAll('[data-detalle-espacio]').forEach(function (detalle) {
+        detalle.hidden = detalle.dataset.detalleEspacio !== nombre;
+      });
+      irA('detalles');
+    });
+  });
+
+  // HU-04 aplica todos los filtros activos a las tarjetas visibles.
+  const tarjetas = Array.from(document.querySelectorAll('.tarjeta-explorar'));
+  const chipsTipo = Array.from(document.querySelectorAll('.tipo-filtro'));
+  const ventanaCategorias = document.getElementById('ventana-categorias');
+  const ventanaBusqueda = document.getElementById('ventana-busqueda');
+  const tituloResultados = document.getElementById('titulo-resultados');
+  const sinResultados = document.getElementById('sin-resultados');
+  const filtroFecha = document.getElementById('filtro-fecha');
+  const filtroHora = document.getElementById('filtro-hora');
+  let tipoActivo = 'Salas de estudio';
+  let busquedaActiva = '';
+  let fechaActiva = true;
+  let horaActiva = true;
+
+  function actualizarTipo(tipo) {
+    tipoActivo = tipo;
+    chipsTipo.forEach(function (chip) {
+      chip.classList.toggle('activo', chip.dataset.tipo === tipo);
+    });
+    const ventanaBotones = ventanaCategorias.querySelectorAll('[data-tipo]');
+    ventanaBotones.forEach(function (boton) {
+      boton.classList.toggle('activo', boton.dataset.tipo === tipo);
+    });
+    aplicarFiltros();
+  }
+
+  function aplicarFiltros() {
+    let visibles = 0;
+    tarjetas.forEach(function (tarjeta) {
+      const coincideTipo = tarjeta.dataset.tipo === tipoActivo;
+      const coincideBusqueda = !busquedaActiva
+        || tarjeta.dataset.nombre.toLowerCase().includes(busquedaActiva.toLowerCase())
+        || 'biblioteca udla park'.includes(busquedaActiva.toLowerCase());
+      const coincideFecha = !fechaActiva || tarjeta.dataset.fecha === '2026-10-20';
+      const coincideHora = !horaActiva
+        || (tarjeta.dataset.inicio <= '10:00' && tarjeta.dataset.fin >= '12:00');
+      const visible = coincideTipo && coincideBusqueda && coincideFecha && coincideHora;
+      tarjeta.hidden = !visible;
+      if (visible) visibles += 1;
+    });
+
+    tituloResultados.textContent = visibles + (tipoActivo === 'Salas de estudio'
+      ? ' salas de estudio'
+      : ' ' + tipoActivo.toLowerCase());
+    sinResultados.hidden = visibles !== 0;
+  }
+
+  chipsTipo.forEach(function (chip) {
+    chip.addEventListener('click', function () { actualizarTipo(chip.dataset.tipo); });
+  });
+
+  document.getElementById('abrir-categorias').addEventListener('click', function () {
+    ventanaCategorias.hidden = false;
+  });
+  document.getElementById('abrir-busqueda').addEventListener('click', function () {
+    ventanaBusqueda.hidden = false;
+  });
+
+  ventanaCategorias.querySelectorAll('[data-tipo]').forEach(function (boton) {
+    boton.addEventListener('click', function () {
+      actualizarTipo(boton.dataset.tipo);
+      ventanaCategorias.hidden = true;
+    });
+  });
+  ventanaBusqueda.querySelectorAll('[data-sugerencia]').forEach(function (boton) {
+    boton.addEventListener('click', function () {
+      busquedaActiva = boton.dataset.sugerencia;
+      ventanaBusqueda.hidden = true;
+      aplicarFiltros();
+    });
+  });
+  document.querySelectorAll('[data-cerrar]').forEach(function (boton) {
+    boton.addEventListener('click', function () {
+      document.getElementById('ventana-' + boton.dataset.cerrar).hidden = true;
+    });
+  });
+
+  filtroFecha.addEventListener('click', function () {
+    fechaActiva = !fechaActiva;
+    filtroFecha.setAttribute('aria-pressed', fechaActiva.toString());
+    aplicarFiltros();
+  });
+  filtroHora.addEventListener('click', function () {
+    horaActiva = !horaActiva;
+    filtroHora.setAttribute('aria-pressed', horaActiva.toString());
+    aplicarFiltros();
+  });
+  document.getElementById('ordenar-disponibles').addEventListener('click', aplicarFiltros);
 
   mostrar(pantallaDeLaUrl());
 });

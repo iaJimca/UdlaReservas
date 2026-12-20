@@ -122,11 +122,86 @@
     </section>
 
     <section data-pantalla="explorar">
-      <header class="pagina-cabecera">
-        <a class="volver" href="#/inicio" aria-label="Volver a Inicio">←</a>
-      </header>
       <h2>Encuentra tu espacio</h2>
-      <p>El lugar ideal está cerca de ti.</p>
+      <p class="explorar-subtitulo">El lugar ideal está cerca de ti.</p>
+
+      <button class="explorar-buscar" id="abrir-busqueda" type="button"
+        aria-label="Busca por nombre o edificio">
+        <span aria-hidden="true">⌕</span>
+        <span>Busca por nombre o edificio</span>
+      </button>
+
+      <div class="tipos-filtro" aria-label="Filtros de tipo">
+        <button class="tipo-filtro activo" type="button" data-tipo="Salas de estudio">Salas de estudio</button>
+        <button class="tipo-filtro" type="button" data-tipo="Laboratorios de informática">Laboratorios de informática</button>
+        <button class="tipo-filtro" type="button" data-tipo="Canchas">Canchas</button>
+        <button class="tipo-filtro" type="button" data-tipo="Audiovisuales">Audiovisuales</button>
+      </div>
+
+      <div class="filtros-fecha-hora">
+        <button class="filtro-activo" id="filtro-fecha" type="button" aria-pressed="true">Mar, 20 oct ▾</button>
+        <button class="filtro-activo" id="filtro-hora" type="button" aria-pressed="true">10:00-12:00 ◷</button>
+        <button class="abrir-categorias" id="abrir-categorias" type="button" aria-label="Abrir categorías">≡</button>
+      </div>
+
+      <div class="resultado-cabecera">
+        <h3 id="titulo-resultados">12 salas de estudio</h3>
+        <button id="ordenar-disponibles" type="button">Disponibles primero <span aria-hidden="true">↕</span></button>
+      </div>
+      <div id="lista-espacios" class="lista-espacios">
+        <article class="tarjeta-explorar" data-tipo="Salas de estudio"
+          data-nombre="Sala Colaborativa 04" data-fecha="2026-10-20" data-hora="10:00-12:00"
+          data-inicio="10:00" data-fin="12:00">
+          <img src="img/sala-colaborativa.jpg" alt="Sala Colaborativa 04">
+          <span class="tarjeta-disponible">Libre de 10:00 a 12:00</span>
+          <div class="tarjeta-contenido">
+            <strong>Sala Colaborativa 04</strong>
+            <p>Biblioteca Udla Park</p>
+            <p>6 personas · Wifi y pizarra</p>
+            <a class="ver-sala" href="#/detalles" data-espacio="Sala Colaborativa 04">Ver sala →</a>
+          </div>
+        </article>
+
+        <article class="tarjeta-explorar" data-tipo="Salas de estudio"
+          data-nombre="Sala de Estudio 02" data-fecha="2026-10-20" data-hora="09:00-13:00"
+          data-inicio="09:00" data-fin="13:00">
+          <img src="img/sala-estudio-02.jpg" alt="Sala de Estudio 02">
+          <span class="tarjeta-disponible">Libre de 09:00 a 13:00</span>
+          <div class="tarjeta-contenido">
+            <strong>Sala de Estudio 02</strong>
+            <p>Biblioteca Udla Park</p>
+            <p>4 personas · Wifi y pizarra</p>
+            <a class="ver-sala" href="#/detalles" data-espacio="Sala de Estudio 02">Ver sala →</a>
+          </div>
+        </article>
+      </div>
+      <p id="sin-resultados" class="sin-resultados" hidden>No hay espacios que cumplan todos los filtros activos.</p>
+
+      <a class="mapa-enlace" href="#/mapa">▧ Ver espacios en el mapa</a>
+
+      <div class="ventana-emergente" id="ventana-categorias" hidden role="dialog" aria-modal="true"
+        aria-labelledby="titulo-categorias">
+        <h2 id="titulo-categorias">Explora por categoría</h2>
+        <p>Campus Udla Park · Reserva sin coste</p>
+        <button type="button" data-tipo="Salas de estudio">Salas de estudio</button>
+        <button type="button" data-tipo="Laboratorios de informática">Laboratorios de informática</button>
+        <button type="button" data-tipo="Canchas">Canchas</button>
+        <button type="button" data-tipo="Audiovisuales">Audiovisuales</button>
+        <button class="cerrar-emergente" type="button" data-cerrar="categorias">Cerrar</button>
+      </div>
+
+      <div class="ventana-emergente" id="ventana-busqueda" hidden role="dialog" aria-modal="true"
+        aria-labelledby="titulo-busqueda">
+        <h2 id="titulo-busqueda">Buscar un espacio</h2>
+        <p>Elige una sugerencia para ver su disponibilidad.</p>
+        <button type="button" data-sugerencia="Sala Colaborativa 04">Sala Colaborativa 04</button>
+        <button type="button" data-sugerencia="Sala de Estudio 02">Sala de Estudio 02</button>
+        <button type="button" data-sugerencia="Laboratorio de Informática 03">Laboratorio de Informática 03</button>
+        <button type="button" data-sugerencia="Cancha Polideportiva 02">Cancha Polideportiva 02</button>
+        <button type="button" data-sugerencia="Estudio Audiovisual 01">Estudio Audiovisual 01</button>
+        <button class="cerrar-emergente" type="button" data-cerrar="busqueda">Cerrar</button>
+      </div>
+
       <nav class="barra-inferior" aria-label="Navegación principal">
         <a href="#/inicio"><span aria-hidden="true">⌂</span><strong>Inicio</strong></a>
         <a class="activa" href="#/explorar"><span aria-hidden="true">◉</span><strong>Explorar</strong></a>
@@ -138,6 +213,58 @@
     <section data-pantalla="mis-reservas">
       <h2>Mis reservas</h2>
       <p>Tus planes, en un solo lugar.</p>
+    </section>
+
+    <section data-pantalla="detalles">
+      <header class="pagina-cabecera">
+        <a class="volver" href="#/explorar" aria-label="Volver a Explorar espacios">←</a>
+      </header>
+      <article class="detalle-espacio" data-detalle-espacio="Sala Colaborativa 04">
+        <img class="detalle-foto" src="img/sala-colaborativa.jpg" alt="Sala Colaborativa 04">
+        <div class="detalle-contenido">
+          <p class="detalle-categoria">SALAS DE ESTUDIO <span>Sin costo</span></p>
+          <h2>Sala Colaborativa 04</h2>
+          <p class="detalle-ubicacion">Biblioteca Udla Park</p>
+          <p class="detalle-descripcion">Luz natural y todo lo que tu equipo necesita para dar forma a su próximo proyecto.</p>
+
+          <ul class="detalle-caracteristicas">
+            <li>Hasta 6 personas</li>
+            <li>WiFi Para Estudiantes</li>
+            <li>Pizarra</li>
+            <li>Enchufes en mesa</li>
+          </ul>
+
+          <h3>Elige tu fecha</h3>
+          <p class="detalle-mes">Octubre 2026 · Mar, 20 oct</p>
+          <div class="detalle-horario-titulo">
+            <h3>¿A qué hora vienes?</h3>
+            <span>Bloques de 1 h</span>
+          </div>
+          <ul class="detalle-horarios">
+            <li class="horario-ocupado"><span>09:00</span><strong>Ocupado</strong></li>
+            <li class="horario-disponible"><span>10:00</span><strong>Disponible</strong></li>
+            <li class="horario-disponible"><span>11:00</span><strong>Disponible</strong></li>
+            <li class="horario-disponible"><span>12:00</span><strong>Disponible</strong></li>
+            <li class="horario-disponible"><span>13:00</span><strong>Disponible</strong></li>
+            <li class="horario-ocupado"><span>14:00</span><strong>Ocupado</strong></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="detalle-espacio" data-detalle-espacio="Sala de Estudio 02" hidden>
+        <img class="detalle-foto" src="img/sala-estudio-02.jpg" alt="Sala de Estudio 02">
+        <div class="detalle-contenido">
+          <p class="detalle-categoria">SALAS DE ESTUDIO</p>
+          <h2>Sala de Estudio 02</h2>
+          <p class="detalle-ubicacion">Biblioteca Udla Park</p>
+          <ul class="detalle-caracteristicas">
+            <li>4 personas</li>
+            <li>Wifi y pizarra</li>
+          </ul>
+          <h3>¿A qué hora vienes?</h3>
+          <p class="detalle-disponibilidad">Libre de 09:00 a 13:00</p>
+        </div>
+      </article>
     </section>
 
     <section data-pantalla="perfil">
